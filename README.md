@@ -76,4 +76,7 @@ end
 ybus
 ```
 # OUTPUT:
+<img width="1873" height="715" alt="image" src="https://github.com/user-attachments/assets/30557bc7-cae9-4778-b74d-699cdb6326fe" />
+
 # RESULT:
+Thus, the Y-Bus matrix is successfully formed using the Inspection Method. The diagonal elements represent the sum of all admittances connected to the respective buses, while the off-diagonal elements represent the negative of the admittance between the corresponding buses. Hence, the required bus admittance matrix (Y-Bus) is obtained.
